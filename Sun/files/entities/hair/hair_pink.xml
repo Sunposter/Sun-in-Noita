@@ -1,0 +1,17 @@
+<Sprite
+  filename="mods/Sun/files/entities/hair/hair_strip.png"
+  offset_x="0.5"
+  offset_y="0"
+  default_animation="stand" >
+  <RectAnimation
+    name="stand"
+    pos_x="2"
+    pos_y="0"
+    frame_count="1"
+    frame_width="2"
+    frame_height="1"
+    frame_wait="1"
+    frames_per_row="1"
+    loop="1" >
+  </RectAnimation>
+</Sprite>

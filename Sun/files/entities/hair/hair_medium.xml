@@ -1,0 +1,84 @@
+<Entity name="sun_hair_medium">
+
+  <VerletPhysicsComponent
+    num_points="5"
+    stiffness="0.95"
+    resting_distance="1.5"
+    pixelate_sprite_transforms="0"
+    simulate_wind="1"
+    constrain_stretching="1"
+    velocity_dampening="0.85"
+    collide_with_cells="1"
+    mass_min="0.95"
+    mass_max="0.95" >
+  </VerletPhysicsComponent>
+
+  <SpriteComponent
+    _tags="hair_medium_sprite_1"
+    image_file="mods/Sun/files/entities/hair/hair_peach.xml"
+    alpha="1"
+    offset_x="0"
+    offset_y="0.5"
+    update_transform="0"
+    update_transform_rotation="0"
+    z_index="0.605" >
+  </SpriteComponent>
+
+  <SpriteComponent
+    _tags="hair_medium_sprite_2"
+    image_file="mods/Sun/files/entities/hair/hair_peach.xml"
+    alpha="1"
+    offset_x="0"
+    offset_y="0.5"
+    update_transform="0"
+    update_transform_rotation="0"
+    z_index="0.605" >
+  </SpriteComponent>
+
+  <SpriteComponent
+    _tags="hair_medium_sprite_3"
+    image_file="mods/Sun/files/entities/hair/hair_pink.xml"
+    alpha="1"
+    offset_x="0"
+    offset_y="0.5"
+    update_transform="0"
+    update_transform_rotation="0"
+    z_index="0.605" >
+  </SpriteComponent>
+
+  <SpriteComponent
+    _tags="hair_medium_sprite_4"
+    image_file="mods/Sun/files/entities/hair/hair_deep.xml"
+    alpha="1"
+    offset_x="0"
+    offset_y="0.5"
+    update_transform="0"
+    update_transform_rotation="0"
+    z_index="0.605" >
+  </SpriteComponent>
+
+  <InheritTransformComponent
+    parent_hotspot_tag="sun_hair_root" >
+    <Transform
+      position.x="0"
+      position.y="1" >
+    </Transform>
+  </InheritTransformComponent>
+
+  <SpriteStainsComponent
+    sprite_id="0" >
+  </SpriteStainsComponent>
+
+  <SpriteStainsComponent
+    sprite_id="1" >
+  </SpriteStainsComponent>
+
+  <SpriteStainsComponent
+    sprite_id="2" >
+  </SpriteStainsComponent>
+
+  <SpriteStainsComponent
+    sprite_id="3" >
+  </SpriteStainsComponent>
+
+</Entity>
